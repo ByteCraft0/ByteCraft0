@@ -94,13 +94,70 @@ I approach development as an iterative process: understand the problem, implemen
 | AI & ML | Core concepts and Python fundamentals |
 | DevOps | Git workflows, CI and release management |
 
-## 06 / Certifications & Achievements
+## 06 / Credentials & Achievements
 
-- Published Windows builds of HARMONIQ through GitHub Releases.
-- Published AlgoLens as an MIT-licensed open-source project.
-- Participated in hackathon-oriented project development.
+15 learning credentials across programming, AI, cloud, DevOps and professional development.
 
-<!-- Add verified certification names, issuers and public credential links here. -->
+[View my Credly badge portfolio](https://www.credly.com/users/aditya-singh.214c6249) — 13 digital badges.
+
+### Cisco Networking Academy
+
+<div align="center">
+
+<a href="https://www.credly.com/users/aditya-singh.214c6249"><img width="48%" src="assets/credentials/python-1.svg" alt="Python Essentials 1" /></a>
+<a href="https://www.credly.com/users/aditya-singh.214c6249"><img width="48%" src="assets/credentials/python-2.svg" alt="Python Essentials 2" /></a>
+<a href="https://www.credly.com/users/aditya-singh.214c6249"><img width="48%" src="assets/credentials/javascript-1.svg" alt="JavaScript Essentials 1" /></a>
+<a href="https://www.credly.com/users/aditya-singh.214c6249"><img width="48%" src="assets/credentials/javascript-2.svg" alt="JavaScript Essentials 2" /></a>
+<a href="https://www.credly.com/users/aditya-singh.214c6249"><img width="48%" src="assets/credentials/modern-ai.svg" alt="Introduction to Modern AI" /></a>
+
+</div>
+
+### Google Cloud
+
+<div align="center">
+
+<a href="https://www.credly.com/users/aditya-singh.214c6249"><img width="48%" src="assets/credentials/vision.svg" alt="Analyze Images with the Cloud Vision API" /></a>
+<a href="https://www.credly.com/users/aditya-singh.214c6249"><img width="48%" src="assets/credentials/iam.svg" alt="Configure Service Accounts and IAM Roles for Google Cloud" /></a>
+<a href="https://www.credly.com/users/aditya-singh.214c6249"><img width="48%" src="assets/credentials/gemini.svg" alt="Create Your First Gemini Enterprise Application" /></a>
+<a href="https://www.credly.com/users/aditya-singh.214c6249"><img width="48%" src="assets/credentials/ai-studio.svg" alt="Develop AI-Powered Prototypes in Google AI Studio" /></a>
+<a href="https://www.credly.com/users/aditya-singh.214c6249"><img width="48%" src="assets/credentials/compute.svg" alt="The Basics of Google Cloud Compute" /></a>
+
+</div>
+
+### AWS Training & Certification
+
+<div align="center">
+
+<img width="48%" src="assets/credentials/aws-devops.svg" alt="Getting Started with DevOps on AWS" />
+
+</div>
+
+### EY & Microsoft
+
+<div align="center">
+
+<a href="https://www.credly.com/users/aditya-singh.214c6249"><img width="48%" src="assets/credentials/ai-passport.svg" alt="AI Skills Passport" /></a>
+
+</div>
+
+### nasscom / FutureSkills Prime
+
+<div align="center">
+
+<img width="48%" src="assets/credentials/llm.svg" alt="LLM For Young Developers - Foundational Course" />
+
+</div>
+
+### IBM SkillsBuild
+
+<div align="center">
+
+<a href="https://www.credly.com/badges/9f20bb1f-41f6-412c-9165-0bbb8f758ec8"><img width="48%" src="assets/credentials/mindfulness.svg" alt="Explorations into Mindfulness" /></a>
+<a href="https://www.credly.com/users/aditya-singh.214c6249"><img width="48%" src="assets/credentials/professional.svg" alt="Lifelong Professional Skills" /></a>
+
+</div>
+
+*Cards are custom portfolio graphics, not official badge artwork. Most badge cards link to the Credly portfolio; the IBM Mindfulness card links directly to its credential.*
 
 
 ## 07 / GitHub Statistics
