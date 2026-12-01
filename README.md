@@ -1,12 +1,19 @@
+
 <div align="center">
 
-<img width="100%" alt="Aditya Singh — ByteCraft0" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0D1117,50:312E81,100:0891B2&text=Aditya%20Singh&fontColor=FFFFFF&fontSize=48&fontAlignY=35&desc=BYTECRAFT0%20%7C%20CSE%20AI%20%26%20ML&descAlignY=58" />
+<img width="100%" alt="Aditya Singh — ByteCraft0" src="assets/header.svg" />
+
+<br />
 
 <img alt="Learning, engineering, building" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=22D3EE&center=true&vCenter=true&width=520&lines=Learning.+Engineering.+Building.;CSE+Student+%7C+AI+%26+ML;Exploring+Open+Source;Turning+Ideas+Into+Software" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aditya-singh-11b93b3b1/) [![GitHub](https://img.shields.io/badge/GitHub-ByteCraft0-161B22?style=for-the-badge&logo=github)](https://github.com/ByteCraft0)
+<br />
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aditya-singh-11b93b3b1/)
+[![GitHub](https://img.shields.io/badge/GitHub-ByteCraft0-161B22?style=for-the-badge&logo=github)](https://github.com/ByteCraft0)
 
 </div>
+
 
 ## 01 / About Me
 
@@ -110,15 +117,16 @@ I approach development as an iterative process: understand the problem, implemen
 <img width="100%" alt="GitHub activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=ByteCraft0&bg_color=0D1117&color=A5B4FC&line=22D3EE&point=818CF8&hide_border=true&area=true&area_color=312E81" />
 </div>
 
+
 ## 09 / Contribution Snake
 
-<!-- Enable this section after the contribution-snake workflow succeeds for the first time.
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ByteCraft0/ByteCraft0/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ByteCraft0/ByteCraft0/output/github-contribution-grid-snake.svg" />
-  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/ByteCraft0/ByteCraft0/output/github-contribution-grid-snake.svg" />
-</picture>
--->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ByteCraft0/ByteCraft0/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ByteCraft0/ByteCraft0/output/github-contribution-grid-snake.svg" />
+    <img width="100%" alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/ByteCraft0/ByteCraft0/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
 
 [View my GitHub contribution history](https://github.com/ByteCraft0)
 
@@ -130,6 +138,6 @@ I approach development as an iterative process: understand the problem, implemen
 
 Thanks for visiting my profile!
 
-<img width="100%" alt="Gradient footer" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0D1117,50:312E81,100:0891B2" />
+<img width="100%" alt="Gradient footer" src="assets/footer.svg" />
 
 </div>
