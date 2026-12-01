@@ -102,62 +102,106 @@ I approach development as an iterative process: understand the problem, implemen
 
 ### Cisco Networking Academy
 
-<div align="center">
-
-<a href="https://www.credly.com/users/aditya-singh.214c6249"><img width="48%" src="assets/credentials/python-1.svg" alt="Python Essentials 1" /></a>
-<a href="https://www.credly.com/users/aditya-singh.214c6249"><img width="48%" src="assets/credentials/python-2.svg" alt="Python Essentials 2" /></a>
-<a href="https://www.credly.com/users/aditya-singh.214c6249"><img width="48%" src="assets/credentials/javascript-1.svg" alt="JavaScript Essentials 1" /></a>
-<a href="https://www.credly.com/users/aditya-singh.214c6249"><img width="48%" src="assets/credentials/javascript-2.svg" alt="JavaScript Essentials 2" /></a>
-<a href="https://www.credly.com/users/aditya-singh.214c6249"><img width="48%" src="assets/credentials/modern-ai.svg" alt="Introduction to Modern AI" /></a>
-
-</div>
+<table align="center">
+<tr>
+<td width="50%" align="center"><a href="certificates/python-1.pdf"><img width="100%" src="assets/credentials/python-1.svg" alt="Python Essentials 1" /></a>
+<br /><a href="certificates/python-1.pdf">Certificate PDF</a> · <a href="https://www.credly.com/badges/414a0c82-b6aa-4e0a-834e-4123a088d33a/public_url">Verify badge</a>
+</td>
+<td width="50%" align="center"><a href="certificates/python-2.pdf"><img width="100%" src="assets/credentials/python-2.svg" alt="Python Essentials 2" /></a>
+<br /><a href="certificates/python-2.pdf">Certificate PDF</a> · <a href="https://www.credly.com/badges/1ac7050d-6e4c-46a7-8d63-cc2406d185cf/public_url">Verify badge</a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="certificates/javascript-1.pdf"><img width="100%" src="assets/credentials/javascript-1.svg" alt="JavaScript Essentials 1" /></a>
+<br /><a href="certificates/javascript-1.pdf">Certificate PDF</a> · <a href="https://www.credly.com/badges/05eef639-1bb4-4074-a2fb-6ed620efaef7/public_url">Verify badge</a>
+</td>
+<td width="50%" align="center"><a href="certificates/javascript-2.pdf"><img width="100%" src="assets/credentials/javascript-2.svg" alt="JavaScript Essentials 2" /></a>
+<br /><a href="certificates/javascript-2.pdf">Certificate PDF</a> · <a href="https://www.credly.com/badges/4bab060d-374c-4986-8c71-dbb02f21e70c/public_url">Verify badge</a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="certificates/modern-ai.pdf"><img width="100%" src="assets/credentials/modern-ai.svg" alt="Introduction to Modern AI" /></a>
+<br /><a href="certificates/modern-ai.pdf">Certificate PDF</a> · <a href="https://www.credly.com/badges/370f44fe-bc16-4119-9684-6559609ac6d0/public_url">Verify badge</a>
+</td>
+<td width="50%"></td>
+</tr>
+</table>
 
 ### Google Cloud
 
-<div align="center">
-
-<a href="https://www.credly.com/users/aditya-singh.214c6249"><img width="48%" src="assets/credentials/vision.svg" alt="Analyze Images with the Cloud Vision API" /></a>
-<a href="https://www.credly.com/users/aditya-singh.214c6249"><img width="48%" src="assets/credentials/iam.svg" alt="Configure Service Accounts and IAM Roles for Google Cloud" /></a>
-<a href="https://www.credly.com/users/aditya-singh.214c6249"><img width="48%" src="assets/credentials/gemini.svg" alt="Create Your First Gemini Enterprise Application" /></a>
-<a href="https://www.credly.com/users/aditya-singh.214c6249"><img width="48%" src="assets/credentials/ai-studio.svg" alt="Develop AI-Powered Prototypes in Google AI Studio" /></a>
-<a href="https://www.credly.com/users/aditya-singh.214c6249"><img width="48%" src="assets/credentials/compute.svg" alt="The Basics of Google Cloud Compute" /></a>
-
-</div>
+<table align="center">
+<tr>
+<td width="50%" align="center"><a href="https://www.credly.com/badges/4ac8c59e-a4de-4302-ad23-560b6a3fa1c0/public_url"><img width="100%" src="assets/credentials/vision.svg" alt="Analyze Images with the Cloud Vision API" /></a>
+<br /><a href="https://www.credly.com/badges/4ac8c59e-a4de-4302-ad23-560b6a3fa1c0/public_url">Verify badge</a>
+</td>
+<td width="50%" align="center"><a href="https://www.credly.com/badges/12aca1d4-4a30-48f0-b6ea-d3ceb41daa0f/public_url"><img width="100%" src="assets/credentials/iam.svg" alt="Configure Service Accounts and IAM Roles for Google Cloud" /></a>
+<br /><a href="https://www.credly.com/badges/12aca1d4-4a30-48f0-b6ea-d3ceb41daa0f/public_url">Verify badge</a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="https://www.credly.com/badges/93ece1f1-585c-4d20-813f-6e35ae77bb9a/public_url"><img width="100%" src="assets/credentials/gemini.svg" alt="Create Your First Gemini Enterprise Application" /></a>
+<br /><a href="https://www.credly.com/badges/93ece1f1-585c-4d20-813f-6e35ae77bb9a/public_url">Verify badge</a>
+</td>
+<td width="50%" align="center"><a href="https://www.credly.com/badges/12061d34-da09-4ca8-bad9-6e90ad4ad99b/public_url"><img width="100%" src="assets/credentials/ai-studio.svg" alt="Develop AI-Powered Prototypes in Google AI Studio" /></a>
+<br /><a href="https://www.credly.com/badges/12061d34-da09-4ca8-bad9-6e90ad4ad99b/public_url">Verify badge</a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center"><a href="https://www.credly.com/badges/978461d4-cd5e-4594-b915-9320a9889306/public_url"><img width="100%" src="assets/credentials/compute.svg" alt="The Basics of Google Cloud Compute" /></a>
+<br /><a href="https://www.credly.com/badges/978461d4-cd5e-4594-b915-9320a9889306/public_url">Verify badge</a>
+</td>
+<td width="50%"></td>
+</tr>
+</table>
 
 ### AWS Training & Certification
 
-<div align="center">
-
-<img width="48%" src="assets/credentials/aws-devops.svg" alt="Getting Started with DevOps on AWS" />
-
-</div>
+<table align="center">
+<tr>
+<td width="50%" align="center"><a href="certificates/aws-devops.pdf"><img width="100%" src="assets/credentials/aws-devops.svg" alt="Getting Started with DevOps on AWS" /></a>
+<br /><a href="certificates/aws-devops.pdf">Certificate PDF</a>
+</td>
+<td width="50%"></td>
+</tr>
+</table>
 
 ### EY & Microsoft
 
-<div align="center">
-
-<a href="https://www.credly.com/users/aditya-singh.214c6249"><img width="48%" src="assets/credentials/ai-passport.svg" alt="AI Skills Passport" /></a>
-
-</div>
+<table align="center">
+<tr>
+<td width="50%" align="center"><a href="certificates/ai-passport.pdf"><img width="100%" src="assets/credentials/ai-passport.svg" alt="AI Skills Passport" /></a>
+<br /><a href="certificates/ai-passport.pdf">Certificate PDF</a> · <a href="https://www.credly.com/badges/519f1cfb-16ac-4b74-95da-593e47384a30/public_url">Verify badge</a>
+</td>
+<td width="50%"></td>
+</tr>
+</table>
 
 ### nasscom / FutureSkills Prime
 
-<div align="center">
-
-<img width="48%" src="assets/credentials/llm.svg" alt="LLM For Young Developers - Foundational Course" />
-
-</div>
+<table align="center">
+<tr>
+<td width="50%" align="center"><a href="certificates/llm.pdf"><img width="100%" src="assets/credentials/llm.svg" alt="LLM For Young Developers - Foundational Course" /></a>
+<br /><a href="certificates/llm.pdf">Certificate PDF</a>
+</td>
+<td width="50%"></td>
+</tr>
+</table>
 
 ### IBM SkillsBuild
 
-<div align="center">
+<table align="center">
+<tr>
+<td width="50%" align="center"><a href="certificates/mindfulness.pdf"><img width="100%" src="assets/credentials/mindfulness.svg" alt="Explorations into Mindfulness" /></a>
+<br /><a href="certificates/mindfulness.pdf">Certificate PDF</a> · <a href="https://www.credly.com/badges/9f20bb1f-41f6-412c-9165-0bbb8f758ec8/public_url">Verify badge</a>
+</td>
+<td width="50%" align="center"><a href="https://www.credly.com/badges/2d75e4ea-5bb5-4585-aabb-f075cf9475e1/public_url"><img width="100%" src="assets/credentials/professional.svg" alt="Lifelong Professional Skills" /></a>
+<br /><a href="https://www.credly.com/badges/2d75e4ea-5bb5-4585-aabb-f075cf9475e1/public_url">Verify badge</a>
+</td>
+</tr>
+</table>
 
-<a href="https://www.credly.com/badges/9f20bb1f-41f6-412c-9165-0bbb8f758ec8"><img width="48%" src="assets/credentials/mindfulness.svg" alt="Explorations into Mindfulness" /></a>
-<a href="https://www.credly.com/users/aditya-singh.214c6249"><img width="48%" src="assets/credentials/professional.svg" alt="Lifelong Professional Skills" /></a>
+*Custom portfolio graphics, not official badge artwork. PDF links open certificate copies; badge links open individual Credly credentials.*
 
-</div>
-
-*Cards are custom portfolio graphics, not official badge artwork. Most badge cards link to the Credly portfolio; the IBM Mindfulness card links directly to its credential.*
 
 
 ## 07 / GitHub Statistics
