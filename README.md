@@ -1,140 +1,135 @@
-# Hi, I'm Aditya 👋
+<div align="center">
 
-### CSE Student | AI/ML Enthusiast | Developer
+<img width="100%" alt="Aditya Singh — ByteCraft0" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0D1117,50:312E81,100:0891B2&text=Aditya%20Singh&fontColor=FFFFFF&fontSize=48&fontAlignY=35&desc=BYTECRAFT0%20%7C%20CSE%20AI%20%26%20ML&descAlignY=58" />
 
-I'm a Computer Science & Engineering student specializing in **Artificial Intelligence & Machine Learning**, interested in building practical solutions and continuously improving my technical skills.
+<img alt="Learning, engineering, building" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=22D3EE&center=true&vCenter=true&width=520&lines=Learning.+Engineering.+Building.;CSE+Student+%7C+AI+%26+ML;Exploring+Open+Source;Turning+Ideas+Into+Software" />
 
-* 🎓 **B.Tech CSE — AI & ML**
-* 💻 Exploring **Web & Backend Development**
-* 🗄️ Working with **MySQL & Database Design**
-* 🤖 Exploring **AI & Machine Learning**
-* 💻 Practicing **C, Python & Data Structures**
-* 🚀 Building real-world projects and participating in hackathons
-* 📚 Learning → Building → Improving
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aditya-singh-11b93b3b1/) [![GitHub](https://img.shields.io/badge/GitHub-ByteCraft0-161B22?style=for-the-badge&logo=github)](https://github.com/ByteCraft0)
 
----
+</div>
 
-## 🛠️ Tech Stack
+## 01 / About Me
 
-### 💻 Languages
+I'm a B.Tech Computer Science & Engineering student specializing in Artificial Intelligence & Machine Learning. I enjoy building practical software, understanding how systems work, and improving through hands-on development.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=c,python,js,html,css" />
-</p>
+- Exploring full-stack development, databases and application architecture.
+- Practicing C, Python and Data Structures & Algorithms.
+- Building desktop, mobile and web applications.
+- Learning through open-source projects and hackathons.
 
-### 🌐 Web & Backend
+## 02 / Featured Projects
 
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express" />
-</p>
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>HARMONIQ</h3>
+<p>High-fidelity music player for Windows, with an Android edition in development. Features local music management, audio processing and modern playback controls.</p>
+<p><code>Electron</code> <code>React</code> <code>TypeScript</code></p>
+<a href="https://github.com/ByteCraft0/Harmoniq">Repository</a> · <a href="https://github.com/ByteCraft0/Harmoniq/releases">Windows releases</a>
+</td>
+<td width="50%" valign="top">
+<h3>AlgoLens</h3>
+<p>Open-source educational DSA visualizer with interactive execution, synchronized source code, complexity analysis and human-led C implementations.</p>
+<p><code>React</code> <code>Vite</code> <code>C</code> <code>Monaco</code></p>
+<a href="https://github.com/ByteCraft0/AlgoLens">Repository</a> · MIT License
+</td>
+</tr>
+<tr>
+<td valign="top">
+<h3>Agronex</h3>
+<p>Farmer procurement and agricultural marketplace platform focused on slot booking, queue coordination, procurement tracking and accessibility.</p>
+<p><code>Agriculture</code> <code>Full-stack</code></p>
+</td>
+<td valign="top">
+<h3>Shelter Management System</h3>
+<p>Project responding to a DRDO problem statement, focused on centralized shelter information, database design and record management.</p>
+<p><code>MySQL</code> <code>Backend</code> <code>API</code></p>
+</td>
+</tr>
+<tr><td colspan="2" valign="top">
+<h3>Linked List Programs in C</h3>
+<p>Fundamental singly, doubly and circular linked list implementations, including insertion, deletion and traversal.</p>
+<a href="https://github.com/ByteCraft0/Linked_list_in_C">Repository</a>
+</td></tr>
+</table>
 
-### 🗄️ Database
+## 03 / Technology Stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql" />
-</p>
+Technologies I've worked with or am exploring:
 
-### 🔧 Tools & Platforms
+**Languages & web fundamentals**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
+<img alt="C, Python, JavaScript, TypeScript, HTML, CSS" src="https://skillicons.dev/icons?i=c,py,js,ts,html,css&theme=dark" />
 
----
+**Frameworks & platforms**
 
-## 🚀 Featured Projects
+<img alt="React, Node.js, Express, Electron, Vite, Tailwind CSS" src="https://skillicons.dev/icons?i=react,nodejs,express,electron,vite,tailwind&theme=dark" />
 
-### 🏠 Shelter Management System
+**Databases & development tools**
 
-**DRDO Problem Statement | Currently in Development**
+<img alt="MySQL, Git, GitHub, VS Code, Android Studio, GitHub Actions, Vitest" src="https://skillicons.dev/icons?i=mysql,git,github,vscode,androidstudio,githubactions,vitest&theme=dark" />
 
-A technology-driven solution developed in response to a **DRDO problem statement**, focused on efficient shelter management and centralized information handling.
+## 04 / Open-Source Development
 
-**Currently working on:**
+I approach development as an iterative process: understand the problem, implement, test, document and improve.
 
-* 🗄️ Database design & MySQL
-* 🔗 Backend & API development
-* 📊 Management and record tracking
-* 💻 User-focused system design
+- **AlgoLens:** MIT-licensed educational software; human-led algorithm implementations with AI-assisted integration.
+- **Harmoniq:** Windows software releases, playback improvements and Android development.
+- **Data Structures in C:** foundational algorithm and data structure practice.
 
-> Building a practical technology solution to address a real-world problem.
+## 05 / Currently Learning
 
----
+| Area | Focus |
+| --- | --- |
+| Data Structures & Algorithms | Sorting, searching and C implementations |
+| Software Engineering | Architecture, testing and reliability |
+| Full-stack Development | React, APIs and database design |
+| AI & ML | Core concepts and Python fundamentals |
+| DevOps | Git workflows, CI and release management |
 
-### 🌾 Agricare — Farmer Procurement Management System
+## 06 / Certifications & Achievements
 
-A platform designed to help farmers reduce waiting times and uncertainty at procurement centres.
+- Published Windows builds of HARMONIQ through GitHub Releases.
+- Published AlgoLens as an MIT-licensed open-source project.
+- Participated in hackathon-oriented project development.
 
-**Key Features:**
+<!-- Add verified certification names, issuers and public credential links here. -->
 
-* 👨‍🌾 Farmer registration
-* 📅 Procurement slot booking
-* 🔄 Real-time queue management
-* 📱 Notifications and updates
-* 📦 Procurement status tracking
-* 💰 Payment status tracking
+## 07 / GitHub Statistics
 
-> Built as part of our journey toward solving real-world problems through technology.
+<div align="center">
+<img height="165" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=ByteCraft0&show_icons=true&hide_border=true&bg_color=0D1117&title_color=818CF8&text_color=C9D1D9&icon_color=22D3EE" />
+<img height="165" alt="Top languages by repository code" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ByteCraft0&layout=compact&hide_border=true&bg_color=0D1117&title_color=818CF8&text_color=C9D1D9" />
+<br />
+<img alt="Contribution streak" src="https://streak-stats.demolab.com?user=ByteCraft0&theme=github-dark-blue&hide_border=true" />
+</div>
 
----
+## 08 / Contribution Activity
 
-### 💻 Linked List Programs in C
+<div align="center">
+<img width="100%" alt="GitHub activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=ByteCraft0&bg_color=0D1117&color=A5B4FC&line=22D3EE&point=818CF8&hide_border=true&area=true&area_color=312E81" />
+</div>
 
-A collection of implementations covering fundamental linked-list data structures in C.
+## 09 / Contribution Snake
 
-**Implemented:**
+<!-- Enable this section after the contribution-snake workflow succeeds for the first time.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ByteCraft0/ByteCraft0/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ByteCraft0/ByteCraft0/output/github-contribution-grid-snake.svg" />
+  <img alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/ByteCraft0/ByteCraft0/output/github-contribution-grid-snake.svg" />
+</picture>
+-->
 
-* 🔹 Singly Linked List
-* 🔹 Doubly Linked List
-* 🔹 Circular Linked List
-* 🔹 Insertion & deletion operations
-* 🔹 Traversal and display operations
-
-🔗 **[View Repository →](https://github.com/ByteCraft0/Linked_list_in_C)**
-
----
-
-## 📌 Currently Working On
-
-* 🏠 **Shelter Management System — DRDO Problem Statement**
-* 🗄️ **Database Design & MySQL**
-* 🔗 **Backend & API Development**
-* 💻 **Data Structures & Algorithms**
-* 🤖 **AI & ML Fundamentals**
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ByteCraft0&show_icons=true&hide_border=true&rank_icon=github" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ByteCraft0&layout=compact&hide_border=true" height="170"/>
-</p>
-
----
-
-## 🔥 Contribution Streak
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=ByteCraft0&hide_border=true" />
-</p>
-
----
-
-## 🤝 Connect With Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/aditya-singh-11b93b3b1/?isSelfProfile=true">
-    <img src="https://skillicons.dev/icons?i=linkedin" width="45" />
-  </a>
-    
-  <a href="https://github.com/ByteCraft0">
-    <img src="https://skillicons.dev/icons?i=github" width="45" />
-  </a>
-</p>
+[View my GitHub contribution history](https://github.com/ByteCraft0)
 
 ---
 
-### 💡 Build. Learn. Improve. Repeat.
+<div align="center">
 
-Thanks for visiting my profile! ⭐
+**Build. Learn. Improve. Repeat.**
+
+Thanks for visiting my profile!
+
+<img width="100%" alt="Gradient footer" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0D1117,50:312E81,100:0891B2" />
+
+</div>
