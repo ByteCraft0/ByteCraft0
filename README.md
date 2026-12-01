@@ -111,11 +111,15 @@ I approach development as an iterative process: understand the problem, implemen
 <img alt="Contribution streak" src="https://streak-stats.demolab.com?user=ByteCraft0&theme=github-dark-blue&hide_border=true" />
 </div>
 
+
 ## 08 / Contribution Activity
 
 <div align="center">
-<img width="100%" alt="GitHub activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=ByteCraft0&bg_color=0D1117&color=A5B4FC&line=22D3EE&point=818CF8&hide_border=true&area=true&area_color=312E81" />
+
+[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ByteCraft0&theme=react-dark&hide_border=true&area=true)](https://github.com/ByteCraft0)
+
 </div>
+
 
 
 ## 09 / Contribution Snake
