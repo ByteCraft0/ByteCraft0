@@ -102,23 +102,29 @@ I approach development as an iterative process: understand the problem, implemen
 
 <!-- Add verified certification names, issuers and public credential links here. -->
 
+
 ## 07 / GitHub Statistics
 
 <div align="center">
-<img height="165" alt="GitHub statistics" src="https://github-readme-stats.vercel.app/api?username=ByteCraft0&show_icons=true&hide_border=true&bg_color=0D1117&title_color=818CF8&text_color=C9D1D9&icon_color=22D3EE" />
-<img height="165" alt="Top languages by repository code" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ByteCraft0&layout=compact&hide_border=true&bg_color=0D1117&title_color=818CF8&text_color=C9D1D9" />
-<br />
-<img alt="Contribution streak" src="https://streak-stats.demolab.com?user=ByteCraft0&theme=github-dark-blue&hide_border=true" />
-</div>
 
+<img width="48%" alt="GitHub statistics" src="https://raw.githubusercontent.com/ByteCraft0/ByteCraft0/analytics/github-stats.svg" />
+<img width="48%" alt="Top languages" src="https://raw.githubusercontent.com/ByteCraft0/ByteCraft0/analytics/top-languages.svg" />
+
+<br />
+
+<img alt="Contribution streak" src="https://streak-stats.demolab.com?user=ByteCraft0&theme=github-dark-blue&hide_border=true" />
+
+</div>
 
 ## 08 / Contribution Activity
 
 <div align="center">
 
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=ByteCraft0&theme=react-dark&hide_border=true&area=true)](https://github.com/ByteCraft0)
+<img width="100%" alt="GitHub contribution activity" src="https://raw.githubusercontent.com/ByteCraft0/ByteCraft0/analytics/activity-graph.svg" />
 
 </div>
+
+
 
 
 
