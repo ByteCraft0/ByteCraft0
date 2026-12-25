@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="144" viewBox="0 0 600 144" role="img" aria-label="Harmoniq">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#0D1117"/>
+      <stop offset="1" stop-color="#17253A"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#91A4BC" stroke-opacity=".08"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="598" height="142" rx="11" fill="url(#bg)" stroke="#40546A"/>
+  <path d="M11 1h578a10 10 0 0 1 10 10v3H1v-3A10 10 0 0 1 11 1Z" fill="#A78BFA" fill-opacity=".93"/>
+  <rect x="361" y="15" width="238" height="128" fill="url(#grid)" opacity=".9"/>
+  <text x="25" y="50" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" letter-spacing="1.2" fill="#A78BFA">DESKTOP AUDIO</text>
+  <text x="24" y="95" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="bold" fill="#F1F5F9">Harmoniq</text>
+  <g transform="translate(403 24)" fill="none" stroke="#C4B5FD" stroke-linecap="round">
+<path d="M0 48h15m126 0h15" stroke-opacity=".55" stroke-width="3"/>
+<path d="M23 34v28M39 18v60M55 30v36M71 5v86M87 21v54M103 11v74M119 33v30M135 26v44" stroke="#A78BFA" stroke-width="6"/>
+<circle cx="78" cy="48" r="47" stroke-opacity=".13"/>
+</g>
+</svg>

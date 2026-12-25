@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="144" viewBox="0 0 600 144" role="img" aria-label="AgroNex">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0" stop-color="#0D1117"/>
+      <stop offset="1" stop-color="#17253A"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#91A4BC" stroke-opacity=".08"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="598" height="142" rx="11" fill="url(#bg)" stroke="#40546A"/>
+  <path d="M11 1h578a10 10 0 0 1 10 10v3H1v-3A10 10 0 0 1 11 1Z" fill="#86EFAC" fill-opacity=".93"/>
+  <rect x="361" y="15" width="238" height="128" fill="url(#grid)" opacity=".9"/>
+  <text x="25" y="50" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" letter-spacing="1.2" fill="#86EFAC">AGRICULTURAL PROCUREMENT</text>
+  <text x="24" y="95" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="bold" fill="#F1F5F9">AgroNex</text>
+  <g transform="translate(402 23)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M10 91Q44 63 75 88T150 86M7 104Q45 77 78 100T152 98" stroke="#86EFAC" stroke-opacity=".55" stroke-width="2.5"/>
+<path d="M79 84V35" stroke="#BBF7D0" stroke-width="3"/>
+<path d="M79 49Q47 49 38 10Q73 11 79 49ZM79 65Q110 64 126 30Q92 27 79 65Z" fill="#14532D" stroke="#86EFAC" stroke-width="2.5"/>
+<path d="M47 20l29 25m40-5L83 60" stroke="#86EFAC" stroke-width="2"/>
+</g>
+</svg>

@@ -1,12 +1,18 @@
-<p align="center">
-  <img src="assets/header.svg" width="100%" alt="Aditya Singh · ByteCraft0 · Computer Science, AI and Machine Learning" />
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/aditya-singh-11b93b3b1/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://github.com/ByteCraft0?tab=repositories">Repositories</a> &nbsp;·&nbsp;
-  <a href="https://www.credly.com/users/aditya-singh.214c6249">Credly</a>
-</p>
+<img width="100%" alt="Aditya Singh — ByteCraft0" src="assets/header.svg" />
+
+<br />
+
+<img alt="Learning, engineering, building" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=22D3EE&center=true&vCenter=true&width=520&lines=Learning.+Engineering.+Building.;CSE+Student+%7C+AI+%26+ML;Exploring+Open+Source;Turning+Ideas+Into+Software" />
+
+<br />
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aditya-singh-11b93b3b1/)
+[![GitHub](https://img.shields.io/badge/GitHub-ByteCraft0-161B22?style=for-the-badge&logo=github)](https://github.com/ByteCraft0?tab=repositories)
+[![Credly](https://img.shields.io/badge/Credly-Credentials-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/aditya-singh.214c6249)
+
+</div>
 
 ## 01 / About Me
 
@@ -16,30 +22,57 @@ I'm now building [NexusGrid](https://github.com/ByteCraft0/NexusGrid) in Go. If 
 
 ## 02 / Featured Projects
 
-### [AlgoLens](https://github.com/ByteCraft0/AlgoLens)
-
-An open-source platform for exploring [184 algorithms](https://github.com/ByteCraft0/AlgoLens#algorithm-catalog) in five languages. Its **18 interactive labs** let you compare sorting methods, inspect memory layouts, and test how caches work.
-
-`React` `JavaScript` `C` · [Screenshots](https://github.com/ByteCraft0/AlgoLens#screenshots)
-
-### [NexusGrid](https://github.com/ByteCraft0/NexusGrid)
-
-A distributed task engine that splits jobs into tasks and [leases them to workers](https://github.com/ByteCraft0/NexusGrid/blob/main/docs/protocol.md). In the demo, workers count primes in separate ranges and the controller adds up their totals.
-
-`Go` `gRPC` `Protobuf` · [Quick start](https://github.com/ByteCraft0/NexusGrid#quick-start-trusted-localhost)
-
-### [Harmoniq](https://github.com/ByteCraft0/Harmoniq)
-
-A Windows music player with local library search, a 10-band equalizer, and a built-in voice assistant called Pulse Orb.
-
-`Electron` `React` `TypeScript` · [Releases](https://github.com/ByteCraft0/Harmoniq/releases)
-
-### More projects
-
-- **[AgroNex](https://github.com/ByteCraft0/Farmer_procurement_system)** helps farmers book procurement slots, track queues, and negotiate with buyers.
-- **[ThermoShelter](https://github.com/ByteCraft0/Shelter_Management_System)** models how climate, materials, and shelter orientation affect indoor temperatures.
-- **[MoneyMate](https://github.com/ByteCraft0/MoneyMate)** tracks income, expenses, and transfers with Python, Flask, and MySQL.
-- **[Linked Lists in C](https://github.com/ByteCraft0/Linked_list_in_C)** lets you build and modify singly, doubly, and circular lists from the terminal.
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/ByteCraft0/AlgoLens"><img width="100%" src="assets/projects/algolens.svg" alt="AlgoLens — Algorithms &amp; Learning" /></a>
+<p>Open-source CS learning platform with <strong>184 algorithms</strong>, five languages and <strong>18 interactive labs</strong>.</p>
+<p><code>React</code> <code>JavaScript</code> <code>C</code></p>
+<p><strong><a href="https://github.com/ByteCraft0/AlgoLens">Repository</a> &middot; <a href="https://github.com/ByteCraft0/AlgoLens#screenshots">Screenshots</a></strong></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ByteCraft0/NexusGrid"><img width="100%" src="assets/projects/nexusgrid.svg" alt="NexusGrid — Distributed Computing" /></a>
+<p>A Go task engine with a gRPC controller, concurrent workers, task leases and duplicate-result protection.</p>
+<p><code>Go</code> <code>gRPC</code> <code>Protobuf</code></p>
+<p><strong><a href="https://github.com/ByteCraft0/NexusGrid">Repository</a> &middot; <a href="https://github.com/ByteCraft0/NexusGrid#quick-start-trusted-localhost">Quick start</a></strong></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/ByteCraft0/Harmoniq"><img width="100%" src="assets/projects/harmoniq.svg" alt="Harmoniq — Desktop Audio" /></a>
+<p>Windows music player with local library search, advanced equalization and the Pulse Orb voice assistant.</p>
+<p><code>Electron</code> <code>React</code> <code>TypeScript</code></p>
+<p><strong><a href="https://github.com/ByteCraft0/Harmoniq">Repository</a> &middot; <a href="https://github.com/ByteCraft0/Harmoniq/releases">Releases</a></strong></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ByteCraft0/Farmer_procurement_system"><img width="100%" src="assets/projects/agronex.svg" alt="AgroNex — Agricultural Procurement" /></a>
+<p>Connects farmers and buyers through procurement slot booking, queue tracking and marketplace negotiations.</p>
+<p><code>React</code> <code>Node.js</code> <code>MySQL</code></p>
+<p><strong><a href="https://github.com/ByteCraft0/Farmer_procurement_system">Repository</a></strong></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/ByteCraft0/Shelter_Management_System"><img width="100%" src="assets/projects/thermoshelter.svg" alt="ThermoShelter — Thermal Simulation" /></a>
+<p>Models how climate, material choices and shelter orientation affect indoor temperatures.</p>
+<p><code>Thermal modeling</code> <code>Simulation</code></p>
+<p><strong><a href="https://github.com/ByteCraft0/Shelter_Management_System">Repository</a></strong></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/ByteCraft0/MoneyMate"><img width="100%" src="assets/projects/moneymate.svg" alt="MoneyMate — Personal Finance" /></a>
+<p>Tracks income, expenses and account transfers with monthly summaries and charts.</p>
+<p><code>Python</code> <code>Flask</code> <code>MySQL</code></p>
+<p><strong><a href="https://github.com/ByteCraft0/MoneyMate">Repository</a></strong></p>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<h3><a href="https://github.com/ByteCraft0/Linked_list_in_C">Linked Lists in C</a></h3>
+<p>Menu-driven implementations of singly, doubly and circular linked lists.</p>
+<p><code>C</code> <code>Data structures</code> &middot; <a href="https://github.com/ByteCraft0/Linked_list_in_C">Repository</a></p>
+</td>
+</tr>
+</table>
 
 ## 03 / Technology Stack
 
