@@ -1,92 +1,78 @@
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Aditya Singh · ByteCraft0 · Computer Science, AI and Machine Learning" />
+</p>
 
-<div align="center">
-
-<img width="100%" alt="Aditya Singh — ByteCraft0" src="assets/header.svg" />
-
-<br />
-
-<img alt="Learning, engineering, building" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1000&color=22D3EE&center=true&vCenter=true&width=520&lines=Learning.+Engineering.+Building.;CSE+Student+%7C+AI+%26+ML;Exploring+Open+Source;Turning+Ideas+Into+Software" />
-
-<br />
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/aditya-singh-11b93b3b1/)
-[![GitHub](https://img.shields.io/badge/GitHub-ByteCraft0-161B22?style=for-the-badge&logo=github)](https://github.com/ByteCraft0)
-
-</div>
-
+<p align="center">
+  <a href="https://www.linkedin.com/in/aditya-singh-11b93b3b1/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://github.com/ByteCraft0?tab=repositories">Repositories</a> &nbsp;·&nbsp;
+  <a href="https://www.credly.com/users/aditya-singh.214c6249">Credly</a>
+</p>
 
 ## 01 / About Me
 
 I'm Aditya, a B.Tech student in Computer Science and Engineering specializing in AI and machine learning. I built [AlgoLens](https://github.com/ByteCraft0/AlgoLens) so students can step through an algorithm and see how each line of code changes the data.
 
-I'm now building [NexusGrid](https://github.com/ByteCraft0/NexusGrid), a distributed task engine in Go. I designed it so a worker can resend a result after a lost acknowledgement without the system counting it twice.
+I'm now building [NexusGrid](https://github.com/ByteCraft0/NexusGrid) in Go. If a worker submits a result and the reply gets lost, the worker can safely send it again. The controller counts the result only once.
 
 ## 02 / Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3>HARMONIQ</h3>
-<p>High-fidelity music player for Windows, with an Android edition in development. Features local music management, audio processing and modern playback controls.</p>
-<p><code>Electron</code> <code>React</code> <code>TypeScript</code></p>
-<a href="https://github.com/ByteCraft0/Harmoniq">Repository</a> · <a href="https://github.com/ByteCraft0/Harmoniq/releases">Windows releases</a>
-</td>
-<td width="50%" valign="top">
-<h3>AlgoLens</h3>
-<p>Open-source educational DSA visualizer with interactive execution, synchronized source code, complexity analysis and human-led C implementations.</p>
-<p><code>React</code> <code>Vite</code> <code>C</code> <code>Monaco</code></p>
-<a href="https://github.com/ByteCraft0/AlgoLens">Repository</a> · MIT License
-</td>
-</tr>
-<tr>
-<td valign="top">
-<h3>Agronex</h3>
-<p>Farmer procurement and agricultural marketplace platform focused on slot booking, queue coordination, procurement tracking and accessibility.</p>
-<p><code>Agriculture</code> <code>Full-stack</code></p>
-</td>
-<td valign="top">
-<h3>Shelter Management System</h3>
-<p>Project responding to a DRDO problem statement, focused on centralized shelter information, database design and record management.</p>
-<p><code>MySQL</code> <code>Backend</code> <code>API</code></p>
-</td>
-</tr>
-<tr><td colspan="2" valign="top">
-<h3>Linked List Programs in C</h3>
-<p>Fundamental singly, doubly and circular linked list implementations, including insertion, deletion and traversal.</p>
-<a href="https://github.com/ByteCraft0/Linked_list_in_C">Repository</a>
-</td></tr>
-</table>
+### [AlgoLens](https://github.com/ByteCraft0/AlgoLens)
+
+An open-source platform for exploring [184 algorithms](https://github.com/ByteCraft0/AlgoLens#algorithm-catalog) in five languages. Its **18 interactive labs** let you compare sorting methods, inspect memory layouts, and test how caches work.
+
+`React` `JavaScript` `C` · [Screenshots](https://github.com/ByteCraft0/AlgoLens#screenshots)
+
+### [NexusGrid](https://github.com/ByteCraft0/NexusGrid)
+
+A distributed task engine that splits jobs into tasks and [leases them to workers](https://github.com/ByteCraft0/NexusGrid/blob/main/docs/protocol.md). In the demo, workers count primes in separate ranges and the controller adds up their totals.
+
+`Go` `gRPC` `Protobuf` · [Quick start](https://github.com/ByteCraft0/NexusGrid#quick-start-trusted-localhost)
+
+### [Harmoniq](https://github.com/ByteCraft0/Harmoniq)
+
+A Windows music player with local library search, a 10-band equalizer, and a built-in voice assistant called Pulse Orb.
+
+`Electron` `React` `TypeScript` · [Releases](https://github.com/ByteCraft0/Harmoniq/releases)
+
+### More projects
+
+- **[AgroNex](https://github.com/ByteCraft0/Farmer_procurement_system)** helps farmers book procurement slots, track queues, and negotiate with buyers.
+- **[ThermoShelter](https://github.com/ByteCraft0/Shelter_Management_System)** models how climate, materials, and shelter orientation affect indoor temperatures.
+- **[MoneyMate](https://github.com/ByteCraft0/MoneyMate)** tracks income, expenses, and transfers with Python, Flask, and MySQL.
+- **[Linked Lists in C](https://github.com/ByteCraft0/Linked_list_in_C)** lets you build and modify singly, doubly, and circular lists from the terminal.
 
 ## 03 / Technology Stack
 
-| Area | Technologies |
-| --- | --- |
-| Languages | `Go` `C` `JavaScript` `TypeScript` |
-| Web & desktop | `React` `Electron` `Vite` |
-| Service communication | `gRPC` `Protocol Buffers` |
-| Testing & CI | `Vitest` `GitHub Actions` |
+**Languages**
 
-## 04 / Open-Source Development
+<p>
+  <a href="https://go.dev/"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/GoLang.svg" alt="Go" title="Go" width="44" height="44" /></a>&nbsp;
+  <a href="https://www.open-std.org/jtc1/sc22/wg14/"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/C.svg" alt="C" title="C" width="44" height="44" /></a>&nbsp;
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/JavaScript.svg" alt="JavaScript" title="JavaScript" width="44" height="44" /></a>&nbsp;
+  <a href="https://www.typescriptlang.org/"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/TypeScript.svg" alt="TypeScript" title="TypeScript" width="44" height="44" /></a>&nbsp;
+  <a href="https://www.python.org/"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Python-Dark.svg" alt="Python" title="Python" width="44" height="44" /></a>
+</p>
 
-I approach development as an iterative process: understand the problem, implement, test, document and improve.
+**Web & desktop**
 
-- **AlgoLens:** MIT-licensed educational software; human-led algorithm implementations with AI-assisted integration.
-- **Harmoniq:** Windows software releases, playback improvements and Android development.
-- **Data Structures in C:** foundational algorithm and data structure practice.
+<p>
+  <a href="https://react.dev/"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/React-Dark.svg" alt="React" title="React" width="44" height="44" /></a>&nbsp;
+  <a href="https://www.electronjs.org/"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Electron.svg" alt="Electron" title="Electron" width="44" height="44" /></a>&nbsp;
+  <a href="https://vite.dev/"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Vite-Dark.svg" alt="Vite" title="Vite" width="44" height="44" /></a>
+</p>
 
-## 05 / Currently Learning
+**APIs, testing & CI**
 
-| Area | Focus |
-| --- | --- |
-| Data Structures & Algorithms | Sorting, searching and C implementations |
-| Software Engineering | Architecture, testing and reliability |
-| Full-stack Development | React, APIs and database design |
-| AI & ML | Core concepts and Python fundamentals |
-| DevOps | Git workflows, CI and release management |
+<p>
+  <a href="https://grpc.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/grpc/grpc-original.svg" /><img src="https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/grpc/grpc-plain.svg" alt="gRPC" title="gRPC" width="44" height="44" /></picture></a>&nbsp;
+  <a href="https://protobuf.dev/"><img src="https://raw.githubusercontent.com/vscode-icons/vscode-icons/6c69689fd18494c9a4e8003534e7855ec3c83929/icons/file_type_protobuf.svg" alt="Protocol Buffers" title="Protocol Buffers" width="44" height="44" /></a>&nbsp;
+  <a href="https://vitest.dev/"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/Vitest-Dark.svg" alt="Vitest" title="Vitest" width="44" height="44" /></a>&nbsp;
+  <a href="https://github.com/features/actions"><img src="https://raw.githubusercontent.com/tandpfun/skill-icons/7f7e691e71aec64e8354bf697835e009d1ad80f8/icons/GithubActions-Dark.svg" alt="GitHub Actions" title="GitHub Actions" width="44" height="44" /></a>
+</p>
 
-## 06 / Credentials & Achievements
+## 04 / Credentials & Achievements
 
-[DevOps on AWS](certificates/aws-devops.pdf) · [Google Cloud IAM](https://www.credly.com/badges/12aca1d4-4a30-48f0-b6ea-d3ceb41daa0f/public_url) · [AI Skills Passport](https://www.credly.com/badges/519f1cfb-16ac-4b74-95da-593e47384a30/public_url) · [Credly portfolio](https://www.credly.com/users/aditya-singh.214c6249)
+[DevOps on AWS](certificates/aws-devops.pdf) · [Google Cloud IAM](https://www.credly.com/badges/12aca1d4-4a30-48f0-b6ea-d3ceb41daa0f/public_url) · [AI Skills Passport](https://www.credly.com/badges/519f1cfb-16ac-4b74-95da-593e47384a30/public_url)
 
 <details>
 <summary>View all 15 credentials by issuer</summary>
@@ -124,55 +110,30 @@ I approach development as an iterative process: understand the problem, implemen
 - [Explorations into Mindfulness](assets/credentials/mindfulness.svg) · [PDF](certificates/mindfulness.pdf) · [Badge](https://www.credly.com/badges/9f20bb1f-41f6-412c-9165-0bbb8f758ec8/public_url)
 - [Lifelong Professional Skills](assets/credentials/professional.svg) · [Badge](https://www.credly.com/badges/2d75e4ea-5bb5-4585-aabb-f075cf9475e1/public_url)
 
-*Titles open custom preview cards. PDF and badge links open the original credentials.*
+*Select a title to preview the card or open the PDF or badge for the original credential.*
 
 </details>
 
-## 07 / GitHub Statistics
+## 05 / GitHub Activity
 
-<div align="center">
+<p align="center">
+  <img width="54%" alt="GitHub statistics" src="https://raw.githubusercontent.com/ByteCraft0/ByteCraft0/analytics/github-stats.svg" />
+  <img width="41%" alt="Top languages by code volume" src="https://raw.githubusercontent.com/ByteCraft0/ByteCraft0/analytics/top-languages.svg" />
+</p>
 
-<img width="48%" alt="GitHub statistics" src="https://raw.githubusercontent.com/ByteCraft0/ByteCraft0/analytics/github-stats.svg" />
-<img width="48%" alt="Top languages" src="https://raw.githubusercontent.com/ByteCraft0/ByteCraft0/analytics/top-languages.svg" />
+<p align="center">
+  <img alt="Contribution streak" src="https://streak-stats.demolab.com?user=ByteCraft0&amp;theme=github-dark-blue&amp;hide_border=true" />
+</p>
 
-<br />
-
-<img alt="Contribution streak" src="https://streak-stats.demolab.com?user=ByteCraft0&theme=github-dark-blue&hide_border=true" />
-
-</div>
-
-## 08 / Contribution Activity
-
-<div align="center">
-
-<img width="100%" alt="GitHub contribution activity" src="https://raw.githubusercontent.com/ByteCraft0/ByteCraft0/analytics/activity-graph.svg" />
-
-</div>
-
-
-
-
-
-## 09 / Contribution Snake
+<p align="center">
+  <img width="100%" alt="Contributions over the last 30 days" src="https://raw.githubusercontent.com/ByteCraft0/ByteCraft0/analytics/activity-graph.svg" />
+</p>
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ByteCraft0/ByteCraft0/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ByteCraft0/ByteCraft0/output/github-contribution-grid-snake.svg" />
     <img width="100%" alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/ByteCraft0/ByteCraft0/output/github-contribution-grid-snake.svg" />
   </picture>
 </p>
 
-[View my GitHub contribution history](https://github.com/ByteCraft0)
-
----
-
-<div align="center">
-
-**Build. Learn. Improve. Repeat.**
-
-Thanks for visiting my profile!
-
-<img width="100%" alt="Gradient footer" src="assets/footer.svg" />
-
-</div>
+<img width="100%" alt="Build. Learn. Improve. Repeat." src="assets/footer.svg" />
